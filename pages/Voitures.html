@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIGILANCE AUTO — Voitures</title>
+  <link rel="shortcut icon" href="../images/logo__2_-removebg-preview.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .page-header { background-image: url('../images/voiture6.jpg'); background-size: cover; background-position: center; }
+    .page-header::after { content:''; position:absolute; inset:0; background:rgba(5,5,15,0.82); }
+    .page-header-content { position:relative; z-index:2; }
+    #Voitures-page { background: var(--dark2); }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+        <img src="../images/logo__2_-removebg-preview.png" alt="logo" width="50" height="50">
+        <div class="brand-text">VIGILANCE<br><span>AUTO</span></div>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link active" href="Voitures.html">Voitures</a></li>
+          <li class="nav-item"><a class="nav-link" href="Services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="Tarifs.html">Tarifs</a></li>
+          <li class="nav-item"><a class="nav-link" href="Securite.html">Sécurité</a></li>
+          <li class="nav-item"><a class="nav-link" href="Location%20%26%20Acc%C3%A8s.html">Location & Accès</a></li>
+          <li class="nav-item ms-2"><a class="nav-link btn-nav-cta" href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container page-header-content">
+      <div class="page-eyebrow">Notre Flotte</div>
+      <div class="page-title">VOITURES <span class="accent">DISPONIBLES</span></div>
+      <p class="page-subtitle">Des véhicules fiables, entretenus et prêts à vous transporter en toute élégance.</p>
+    </div>
+  </div>
+
+  <!-- GALERIE -->
+  <section id="Voitures-page">
+    <div class="container mb-5 reveal">
+      <p class="sec-sub">Cliquez sur une voiture pour l'agrandir.</p>
+    </div>
+    <div class="gallery reveal">
+      <div class="gallery-item" onclick="openModal(this)"><img src="../images/voiture6.jpg" alt="Range Rover"><div class="gallery-caption"><span>Véhicule Premium</span><h4>Range Rover</h4></div><div class="gallery-expand">⤢</div></div>
+      <div class="gallery-item" onclick="openModal(this)"><img src="../images/photo-1680451553374-09d8d6a1ca58.avif" alt="Mercedes"><div class="gallery-caption"><span>Berline de Luxe</span><h4>Mercedes-Benz</h4></div><div class="gallery-expand">⤢</div></div>
+      <div class="gallery-item" onclick="openModal(this)"><img src="../images/voiture7.jpg" alt="Range Rover Rose"><div class="gallery-caption"><span>SUV Premium</span><h4>Range Rover Rose</h4></div><div class="gallery-expand">⤢</div></div>
+      <div class="gallery-item" onclick="openModal(this)"><img src="../images/voiture2.jpg" alt="Bugatti"><div class="gallery-caption"><span>Hypercar</span><h4>Bugatti Chiron</h4></div><div class="gallery-expand">⤢</div></div>
+      <div class="gallery-item" onclick="openModal(this)"><img src="../images/vouture3.jpg" alt="Ferrari"><div class="gallery-caption"><span>Supercar</span><h4>LaFerrari</h4></div><div class="gallery-expand">⤢</div></div>
+      <div class="gallery-item" onclick="openModal(this)"><img src="../images/voiture5.jpg" alt="Chevrolet"><div class="gallery-caption"><span>SUV Américain</span><h4>Chevrolet Blazer</h4></div><div class="gallery-expand">⤢</div></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+        <div class="footer-logo-text">VIGILANCE <span>AUTO</span></div>
+        <div style="display:flex;gap:16px">
+          <a href="Contact.html" class="btn-primary-red" style="font-size:.85rem;padding:10px 24px">Réserver</a>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <p class="footer-bottom text-center mb-0">© 2026 <strong style="color:var(--text)">VIGILANCE AUTO</strong> — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <!-- MODAL PHOTO -->
+  <div class="photo-modal" id="photoModal" onclick="closeModal(event)">
+    <span class="modal-close" onclick="closeModal()">&times;</span>
+    <img class="modal-img" id="modalImg" src="" alt="">
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
